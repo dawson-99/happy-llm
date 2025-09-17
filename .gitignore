@@ -1,0 +1,28 @@
+# 忽略模型文件和大型数据集
+*.bin
+*.safetensors
+autodl-tmp/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+.vscode/
+*.log
+.idea/
+*.swp
+*.swo
+*~
+
+# 忽略大型数据文件
+*.h5
+*.pkl
+*.pickle
+checkpoint-*/
+wandb/
+logs/
+
+# 忽略环境配置
+.env
+.venv/
+env/
+venv/
